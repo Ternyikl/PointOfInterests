@@ -1,0 +1,23 @@
+import { IsInt, IsNumber, IsString, Max, Min, MinLength } from 'class-validator';
+
+export class CreatePoisDto {
+  @IsString()
+  @MinLength(3)
+  name: string;
+
+  @IsNumber()
+  @Min(-90)
+  @Max(90)
+  latitude: number;
+
+  @IsNumber()
+  @Min(-180)
+  @Max(180)
+  longitude: number;
+
+  @IsInt()
+  townId: number;
+
+  @IsInt()
+  typeId: number;
+}
