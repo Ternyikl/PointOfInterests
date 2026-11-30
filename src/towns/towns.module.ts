@@ -1,10 +1,10 @@
 import { Module } from '@nestjs/common';
 import { TownsService } from './towns.service.js';
 import { TownsController } from './towns.controller.js';
-import { PrismaService } from '../prisma/prisma.service.js';
+import { PrismaModule } from '../prisma/prisma.service.js';
 
 @Module({
-  imports: [PrismaService],
+  imports: [PrismaModule],
   controllers: [TownsController],
   providers: [TownsService],
 })
