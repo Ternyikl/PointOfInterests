@@ -1,10 +1,10 @@
 import { Module } from '@nestjs/common';
 import { PoisService } from './pois.service.js';
 import { PoisController } from './pois.controller.js';
-import { PrismaService } from '../prisma/prisma.service.js';
+import { PrismaModule } from '../prisma/prisma.service.js';
 
 @Module({
-  imports: [PrismaService],
+  imports: [PrismaModule],
   controllers: [PoisController],
   providers: [PoisService],
 })
